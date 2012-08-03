@@ -1,0 +1,1 @@
+Welcome to the akahuku-firefox-sp wiki!

@@ -9,22 +9,27 @@
 
 sp_rev.37以降では、赤福が以下のカスタムイベントを発火させることで動作順序の問題を解決する。合間合間にを含む他拡張機能は所望の順序（赤福より先か後か）でコンテンツ変更を行える。
 
-### AkahukuContentBeforeApplied　イベント
+### AkahukuContentBeforeApplied　カスタムイベント
 
 赤福がコンテンツを変更する直前に発火する。赤福が変更する予定のドキュメントでのみ。
 
 Event: target = Document, bubbles = true, cancelable = false
 
-### AkahukuContentApplied　イベント
+### AkahukuContentApplied　カスタムイベント
 
 赤福がコンテンツを変更した後に発火する。
 
 Event: target = Document, bubbles = true, cancelable = false
 
-### AkahukuFrameLoaded　イベント (e10sが有効な環境でのみ)
+### AkahukuFrameLoaded　カスタムイベント (e10sが有効な環境でのみ)
 
 E10sが有効な環境で、Frameスクリプトとして赤福が動作しようとする場合に　DOMContentLoaded より前に一度だけ発火する。
 Frameスクリプトでは、XUL Window に Akahuku があるかどうか等の手段で赤福の存在を検知することができないが、
 このイベントの発生を監視すれば早期に赤福（カスタムイベントに対応したバージョン）の存在を検知することができる。
 
 Event: target = (Content Frame Message Manager), bubbles = false, cancelable = false
+
+
+## ToDo
+* arAkahukuLink.openAutoLink　のフック (ねないこ)
+* 

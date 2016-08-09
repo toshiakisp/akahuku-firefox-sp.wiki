@@ -5,3 +5,4 @@
 * [[Firefox互換性問題|CompatibilityIssues]]
 * [[オリジナル版のバグ修正|FixedBugs]]
 * ...
+* [[拡張機能間の連携|CooperationWithExtentions]]
